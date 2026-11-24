@@ -271,3 +271,17 @@ Q25. Suppose a sudden increase in traffic is expected. What would you consider a
 Q26. If an AKS workload grows beyond the initially provisioned capacity, how would you deploy additional infrastructure?
 
 Q27. Why do you store Docker images in ACR instead of Docker Hub?
+
+12. Why do production Kubernetes clusters use multiple control plane nodes?
+13. If a user accidentally receives cluster-admin permissions, what risks does this create, and how would you reduce them?
+14. What is the purpose of a Kubernetes DaemonSet?
+15. If a Kubernetes Deployment rollback succeeds but application errors continue, why might the rollback not resolve the issue?
+16. What operational signals and metrics would you monitor to detect early signs of an unhealthy Kubernetes controller?
+17. How would you configure a Kubernetes HPA with the following requirements?
+    • Deployment: checkout
+    • Namespace: checkout
+    • Minimum replicas: 2
+    • Maximum replicas: 10
+    • CPU target: 65%
+    • Memory target: 75%
+    • Scale-down stabilization: 300 seconds

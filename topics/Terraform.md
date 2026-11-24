@@ -66,3 +66,13 @@ Q. How do you prevent accidental resource deletion in Terraform?
 Q. How do you handle resource naming conflicts in Terraform?
 
 Q. What is the purpose of Terraform state commands?
+
+Q. Terraform apply fails. What are the possible causes and how will you resolve them?
+
+Q. What is a Terraform state file?
+
+Q. What is Terraform remote state management?
+
+
+7. How do you import an existing cloud resource into Terraform state? Explain the process and three important checks after import.
+8. What is the difference between Terraform Refresh and Taint operations, and when should each be used as part of a recovery plan?

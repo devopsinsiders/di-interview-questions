@@ -105,3 +105,18 @@ Q20. Do you use any networking controller in your environment?
 Q21. Have you worked with ingress or egress controllers?
 
 Q22. How can you connect multiple clouds, such as Azure and AWS?
+
+Q. Difference between Application Gateway and Azure Front Door?
+
+Q. Suppose your application is down. How will you troubleshoot? Will you first check the firewall/backend?
+
+Q. Suppose your application is not reachable. Which type of errors will you receive (502, 503, etc.)?
+
+Q. What is Web Application Firewall (WAF)?
+
+1. What is the safest approach for migrating a Windows Server VM with a custom application to a new Azure subscription?
+2. When would you use an Azure NAT Gateway versus assigning public IPs directly to VMs? Explain two operational trade-offs.
+3. How would you stop a compromised guest user from accessing Azure resources while preserving access for legitimate users?
+4. What happens when you redeploy the same Bicep template without changes?
+5. How would you monitor and manage resources across 50 Azure subscriptions while controlling costs?
+6. How would you organize an Azure environment for multiple teams and environments such as Dev, Test, and Production?

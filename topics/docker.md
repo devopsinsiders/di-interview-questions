@@ -29,3 +29,11 @@ Q2. How would you secure Docker? What steps would you take?
 Q3. How does Kubernetes consume an image stored in Azure Container Registry?
 
 Q4. Why would you prefer ACR over Docker Hub in an enterprise Azure environment?
+
+Q. What is Docker?
+
+Q. What is Docker Compose?
+
+Q. What is a Docker image?
+
+Q. What is a multi-stage Dockerfile?

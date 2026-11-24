@@ -33,3 +33,22 @@ Q2. Define conflict with code.
 Q3. What is a state file and how can we manage it? What is Backend Bootstrap?
 
 Q4. How do you handle multiple subscription development in Terraform?
+
+
+Q. Are you using Terraform to manage your infrastructure through Infrastructure as Code (IaC)?
+
+Q. How many Azure subscriptions are you managing?
+
+Q. How do you manage multiple application environments within a single Azure subscription?
+
+Q. How do you segregate Dev and Prod environments, and how do you manage deployments through the pipeline?
+
+Q. How do you implement a Hub-and-Spoke network architecture, and what resources do you keep in the Hub versus the Spokes?
+
+Q. If you need to design a three-tier web application, what infrastructure components would you choose?
+
+Q. If the client does not want to deploy the application on virtual machines, what alternative Azure compute services would you consider?
+
+Q. How do you structure reusable Terraform code using parent and child modules?
+
+Q. How do you automate infrastructure provisioning through a Terraform CI/CD pipeline?

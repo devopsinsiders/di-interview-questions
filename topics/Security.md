@@ -37,3 +37,21 @@ Q8. How do you secure AKS before provisioning it?
 Q9. How do you restrict access to non-production application endpoints?
 
 Q10. How do you protect applications against DDoS/denial-of-service attacks?
+
+
+Q. What is JWT (JSON Web Token)?
+
+Q. What is Azure Key Vault and how do you access it?
+6. Containers & Kubernetes
+Q. What is the difference between a Docker image and a container?
+
+Q. Explain deployment strategies: Rolling Update, Blue-Green and Canary. Which one would you use?
+
+
+Q. What is Maven?
+
+Q. What is the Maven build lifecycle?
+9. Azure Security & Identity Management
+Q. What is a Service Principal?
+
+Q. What is SSO (Single Sign-On)?

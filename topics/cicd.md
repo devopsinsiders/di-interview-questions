@@ -65,3 +65,19 @@ Q22. Deployment was successful but the smoke test failed. How would you troubles
 Q23. What is GitLab CI/CD? Explain your experience/project using it.
 
 Q24. What are Git hooks and where are they used?
+
+Q. Explain your CI/CD pipeline experience.
+
+Q. What is the difference between GitHub Actions and Azure DevOps?
+
+Q. What is a YAML file?
+
+Q. What is Argo CD?
+
+Q. What is Flux?
+
+Q. What is the difference between Argo CD and Flux?
+
+9. What is the difference between workflow_dispatch and manually re-running a failed GitHub Actions workflow?
+10. What mechanism does GitHub provide to restrict which repositories can use a particular self-hosted runner, and why is it important?
+11. How would you write a GitHub Actions workflow that runs only on a self-hosted runner, verifies Docker installation, and builds a Docker image?

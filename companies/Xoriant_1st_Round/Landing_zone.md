@@ -19,3 +19,15 @@ Q . Application Landing Zone and another Landing Zone have AKS/App Service depen
 Q . How do you use CI/CD to deploy Platform Landing Zone and Application Landing Zone? 
 
 Q . How do you implement the CI/CD pipeline?
+
+
+
+Q. Have you worked with Azure Landing Zones?
+
+Q. Explain what an Azure Landing Zone is and provide examples of its implementation.
+6. Azure Networking & Bicep
+Q. You have two VNets deployed in different Azure regions. You need to configure VNet Peering between them. How will you configure it?
+
+Q. Write Bicep code for VNet Peering.
+
+Q. How will you retrieve the Subscription ID when configuring cross-subscription or cross-region VNet Peering?
